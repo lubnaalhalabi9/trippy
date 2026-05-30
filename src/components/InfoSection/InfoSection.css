@@ -1,0 +1,26 @@
+.info-section {
+  padding: 60px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+}
+
+.info-section__item h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #2d2d2d;
+  margin-bottom: 14px;
+}
+
+.info-section__item p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 2;
+}
+
+@media (max-width: 768px) {
+  .info-section {
+    padding: 40px 20px;
+  }
+}

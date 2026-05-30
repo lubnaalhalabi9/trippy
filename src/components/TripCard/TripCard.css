@@ -1,0 +1,44 @@
+.trip-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  flex: 1;
+  border-radius: 7px;
+}
+
+.trip-image {
+  margin: 16px;
+  overflow: hidden;
+  border-radius: 7px;
+}
+
+.trip-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: all 0.3s;
+}
+
+.trip-card img:hover {
+  transform: scale(1.05);
+}
+
+.trip-card__body {
+  padding: 20px;
+}
+
+.trip-card__body h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #2d2d2d;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.trip-card__body p {
+  font-size: 0.88rem;
+  color: #666;
+  line-height: 1.7;
+  text-align: center;
+}
